@@ -1,0 +1,2 @@
+Villarin, Sean Lester C.
+Abstraction basically focuses on important details, while ignoing the uneccesary ones.
